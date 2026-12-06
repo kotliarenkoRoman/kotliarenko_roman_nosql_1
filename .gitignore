@@ -1,0 +1,7 @@
+.env
+*.env
+kaggle.json
+dataset.csv
+.idea/
+.venv/
+__pycache__/
